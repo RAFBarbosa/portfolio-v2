@@ -51,7 +51,7 @@ export function Projects() {
 												href={project.link}
 												target="_blank"
 												rel="noopener noreferrer"
-												className="inline-flex items-baseline font-medium leading-tight text-neutral-200 hover:text-amber-300 focus-visible:text-amber-300 group/link text-base transition-all"
+												className="inline-flex items-baseline font-medium leading-tight text-neutral-200 hover:text-brand focus-visible:text-brand group/link text-base transition-all"
 											>
 												<span className="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
 												<span>
@@ -73,7 +73,7 @@ export function Projects() {
 															key={idx}
 															className="mr-1.5 mt-2"
 														>
-															<div className="flex items-center rounded-full bg-amber-300/10 px-3 py-1 text-xs font-medium leading-5 text-amber-300">
+															<div className="flex items-center rounded-full bg-brand/10 px-3 py-1 text-xs font-medium leading-5 text-brand">
 																{tool}
 															</div>
 														</li>
@@ -89,7 +89,7 @@ export function Projects() {
 										decoding="async"
 										width={200}
 										height={48}
-										className="aspect-video object-cover rounded border-2 border-neutral-200/10 transition-all group-hover:border-amber-200/50 sm:order-1 sm:col-span-2 sm:translate-y-1"
+										className="aspect-video object-cover rounded border-2 border-neutral-200/10 transition-all group-hover:border-brand sm:order-1 sm:col-span-2 sm:translate-y-1"
 									/>
 								</div>
 							</li>

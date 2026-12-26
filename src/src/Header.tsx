@@ -9,10 +9,10 @@ export function Header() {
 			className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-[48%] lg:flex-col lg:justify-between lg:py-24"
 		>
 			<div>
-				<h1 className="text-4xl font-bold tracking-tight text-amber-300 sm:text-5xl">
+				<h1 className="text-4xl font-bold tracking-tight text-brand sm:text-5xl">
 					Raf Barbosa
 				</h1>
-				<h2 className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
+				<h2 className="mt-3 text-lg font-medium tracking-tight text-neutral-200 sm:text-xl">
 					Front End Developer
 				</h2>
 				<p className="mt-4 max-w-xs leading-normal">

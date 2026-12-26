@@ -7,8 +7,8 @@
 		"link": "https://rossoesports.vercel.app/"
 	},
 	{
-		"title": "F1 Brazuka",
-		"description": "A virtual Formula 1 league with F1 and F2 grids, featuring dynamic content like race news, calendar, results, standings, driver profiles, past seasons, and more. Built with GraphQL and a Firebase-authenticated admin dashboard for easy maintenance and expansion.",
+		"title": "Top Sprint League",
+		"description": "A virtual Formula 1 league featuring dynamic content like race news, calendar, countdown to the next race, standings, and more. Built with GraphQL for easy maintenance and expansion.",
 		"tools": ["React", "TailwindCSS", "Typescript", "Hygraph", "Firebase"],
 		"image": "/f1-brazuka.jpg",
 		"link": "https://www.f1brazuka.com/"

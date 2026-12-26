@@ -16,7 +16,7 @@ export function Header() {
 					Front End Developer
 				</h2>
 				<p className="mt-4 max-w-xs leading-normal">
-					I build experiences for the web.
+					I build websites and web apps that are easy to use.
 				</p>
 				<div className="mt-6">
 					<img

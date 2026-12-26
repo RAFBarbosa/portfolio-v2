@@ -8,29 +8,25 @@ export function About() {
 			</div>
 			<div>
 				<p className="mb-4">
-					I’m a front-end developer who loves creating user interfaces
-					that are easy to use and look great. My goal is to build
-					accessible, high-performance websites that focus on
-					usability without losing style or functionality.
+					I’m a front-end developer who builds websites that are easy
+					to use, fast and accessible. I like clean interfaces, and I
+					care about the small details that make them feel right.
 				</p>
 				<p className="mb-4">
-					Currently, I’m working on my personal portfolio to showcase
-					my skills and projects. My focus is on ensuring it reflects
-					my dedication to accessibility and modern web practices
-					while using tools like React, TypeScript, TailwindCSS, SASS,
-					and GraphQL.
+					I build websites for sim racing leagues and teams, plus
+					small web apps that make everyday work easier. I also
+					maintain the WordPress website of PrintForward, Western
+					Canada’s print industry association, where I fix problems,
+					build custom plugins and improve it step by step. I mostly
+					work with React, TypeScript, Tailwind CSS and GraphQL.
 				</p>
 				<p className="mb-4">
-					I have worked in civil engineering, printing, and other
-					fields. Each taught me something new: attention to detail,
-					problem-solving, adapting to changing technologies. These
-					now shape my approach to web development.
+					I also work in printing, and I have a background in civil
+					engineering. Both taught me to be precise, solve problems
+					and pick up new tools quickly.
 				</p>
 				<p>
-					When I’m not coding, I’m usually into motorsport, whether
-					it’s gaming, running a virtual Formula 1 league, or catching
-					up on the latest races. Speed, strategy, and the thrill of
-					it all feel a lot like coding to me.
+					When I’m not coding, I’m usually sim racing.
 				</p>
 			</div>
 		</section>

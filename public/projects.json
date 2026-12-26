@@ -11,7 +11,7 @@
 		"description": "A virtual Formula 1 league featuring dynamic content like race news, calendar, countdown to the next race, standings, and more. Built with GraphQL for easy maintenance and expansion.",
 		"tools": ["React", "TailwindCSS", "Typescript", "Hygraph", "Firebase"],
 		"image": "/feliplay-cup.jpg",
-		"link": "https://www.feliplay.com.br/"
+		"link": "https://feliplay-v2.vercel.app/"
 	},
 	{
 		"title": "Wedding Website",

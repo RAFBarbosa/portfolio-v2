@@ -7,7 +7,7 @@
 		"link": "https://rossoesports.vercel.app/"
 	},
 	{
-		"title": "Top Sprint League",
+		"title": "F1 Brazuka",
 		"description": "A virtual Formula 1 league featuring dynamic content like race news, calendar, countdown to the next race, standings, and more. Built with GraphQL for easy maintenance and expansion.",
 		"tools": ["React", "TailwindCSS", "Typescript", "Hygraph", "Firebase"],
 		"image": "/f1-brazuka.jpg",

@@ -2,28 +2,28 @@
 	{
 		"title": "Rosso Sim Racing",
 		"description": "A website for a sim racing team, with driver lineups, race calendar, highlights and social content. The team updates everything through a custom admin dashboard, with no code needed.",
-		"tools": ["React", "TailwindCSS", "Typescript", "Firebase"],
+		"tools": ["React", "Tailwind CSS", "TypeScript", "Firebase"],
 		"image": "/rosso.webp",
 		"link": "https://rossoesports.vercel.app/"
 	},
 	{
 		"title": "Feliplay Cup",
 		"description": "A website for a virtual Formula 1 league, with race news, calendar, results, standings and driver profiles. The league runs it all through its own admin dashboard.",
-		"tools": ["React", "TailwindCSS", "Typescript", "Hygraph", "Firebase"],
+		"tools": ["React", "Tailwind CSS", "TypeScript", "Hygraph", "Firebase"],
 		"image": "/feliplay-cup.webp",
 		"link": "https://feliplay-v2.vercel.app/"
 	},
 	{
 		"title": "Wedding Website",
 		"description": "A wedding website with everything guests need in one place: schedule, venue, RSVP and more.",
-		"tools": ["HTML", "SASS", "Javascript"],
+		"tools": ["HTML", "Sass", "JavaScript"],
 		"image": "/wedding.webp",
 		"link": "https://natalia-e-victor.vercel.app/"
 	},
 	{
 		"title": "Ignite Lab React",
 		"description": "A platform for watching programming classes, with user accounts and content managed in a CMS. Built during Rocketseat's Ignite Lab week.",
-		"tools": ["React", "TailwindCSS", "Typescript", "Hygraph"],
+		"tools": ["React", "Tailwind CSS", "TypeScript", "Hygraph"],
 		"image": "/ignite-lab.webp",
 		"link": "https://ignite-lab-react-rb.vercel.app/"
 	}

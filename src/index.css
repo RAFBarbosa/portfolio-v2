@@ -6,6 +6,12 @@
 	--color-brand: #edb200;
 }
 
+/* Safari colours its bars from the page background. */
+html,
+body {
+	background-color: var(--color-neutral-700);
+}
+
 :root {
 	scroll-behavior: smooth;
 

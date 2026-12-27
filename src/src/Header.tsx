@@ -21,6 +21,8 @@ export function Header() {
 					<img
 						src={profileImage}
 						alt="Raf Barbosa"
+						width={500}
+						height={500}
 						className="w-32 h-auto rounded border-2 border-neutral-200/10"
 					/>
 				</div>

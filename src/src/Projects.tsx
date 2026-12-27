@@ -21,7 +21,7 @@ export function Projects() {
 				}
 				const data = await response.json();
 				setProjects(data);
-			} catch (err) {
+			} catch {
 				setError("Failed to load projects. Please try again later.");
 			}
 		};

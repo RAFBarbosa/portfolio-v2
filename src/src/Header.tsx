@@ -1,5 +1,4 @@
 import profileImage from "../assets/profile.png";
-// import { Menu } from "./Menu";
 import { Social } from "./Social";
 
 export function Header() {
@@ -25,7 +24,6 @@ export function Header() {
 						className="w-32 h-auto rounded border-2 border-neutral-200/10"
 					/>
 				</div>
-				{/* <Menu /> */}
 			</div>
 			<Social />
 		</header>

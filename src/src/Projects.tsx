@@ -31,7 +31,7 @@ export function Projects() {
 
 	return (
 		<section id="projects" className="mb-16 md:mb-24" aria-label="Projects">
-			<div className="sticky top-0 z-20 -mx-6 mb-4 w-screen md:w-[115%] bg-neutral-700/75 px-6 py-5 backdrop-blur md:-mx-12 md:px-12">
+			<div className="sticky top-0 z-20 -mx-6 mb-4 bg-neutral-700/75 px-6 py-5 backdrop-blur md:-mx-12 md:px-12">
 				<h2 className="text-sm font-bold uppercase tracking-widest text-neutral-200">
 					Projects
 				</h2>
@@ -62,35 +62,45 @@ export function Projects() {
 													</span>
 												</span>
 											</a>
-											<p className="mt-2 text-sm leading-normal">
-												{project.description}
-											</p>
-
-											<ul className="mt-2 flex flex-wrap">
-												{project.tools.map(
-													(tool, idx) => (
-														<li
-															key={idx}
-															className="mr-1.5 mt-2"
-														>
-															<div className="flex items-center rounded-full bg-brand/10 px-3 py-1 text-xs font-medium leading-5 text-brand">
-																{tool}
-															</div>
-														</li>
-													)
-												)}
-											</ul>
 										</h3>
+										<p className="mt-2 text-sm leading-normal">
+											{project.description}
+										</p>
+
+										<ul className="mt-2 flex flex-wrap">
+											{project.tools.map(
+												(tool, idx) => (
+													<li
+														key={idx}
+														className="mr-1.5 mt-2"
+													>
+														<div className="flex items-center rounded-full bg-brand/10 px-3 py-1 text-xs font-medium leading-5 text-brand">
+															{tool}
+														</div>
+													</li>
+												)
+											)}
+										</ul>
 									</div>
-									<img
-										src={project.image}
-										alt={project.title}
-										loading="lazy"
-										decoding="async"
-										width={200}
-										height={48}
-										className="aspect-video object-cover rounded border-2 border-neutral-200/10 transition-all group-hover:border-brand sm:order-1 sm:col-span-2 sm:translate-y-1"
-									/>
+									{/* The title is already a link, so screen readers and the Tab key skip this one. */}
+									<a
+										href={project.link}
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-hidden="true"
+										tabIndex={-1}
+										className="z-10 w-[200px] self-start sm:order-1 sm:col-span-2 sm:w-auto sm:translate-y-1"
+									>
+										<img
+											src={project.image}
+											alt=""
+											loading="lazy"
+											decoding="async"
+											width={200}
+											height={113}
+											className="aspect-video w-full object-cover rounded border-2 border-neutral-200/10 transition-all group-hover:border-brand"
+										/>
+									</a>
 								</div>
 							</li>
 						))

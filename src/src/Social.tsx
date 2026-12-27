@@ -6,21 +6,23 @@ export function Social() {
 			<li className="mr-5 shrink-0">
 				<a
 					href="https://github.com/RAFBarbosa"
+					aria-label="GitHub"
 					target="_blank"
 					rel="noopener noreferrer"
-					className="block hover:text-brand"
+					className="-m-2.5 block p-2.5 hover:text-brand"
 				>
-					<FaGithub />
+					<FaGithub aria-hidden="true" />
 				</a>
 			</li>
 			<li className="mr-5 shrink-0">
 				<a
 					href="https://www.linkedin.com/in/raf-barbosa/"
+					aria-label="LinkedIn"
 					target="_blank"
 					rel="noopener noreferrer"
-					className="block hover:text-brand"
+					className="-m-2.5 block p-2.5 hover:text-brand"
 				>
-					<FaLinkedin />
+					<FaLinkedin aria-hidden="true" />
 				</a>
 			</li>
 		</ul>
